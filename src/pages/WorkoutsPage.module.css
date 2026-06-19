@@ -1,0 +1,34 @@
+.header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.addBtn { background: var(--accent); color: #fff; border: none; padding: 9px 20px; border-radius: 10px; font-weight: 600; font-size: 0.88rem; transition: opacity 0.2s; }
+.addBtn:hover { opacity: 0.85; }
+.formWrap { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 24px; margin-bottom: 24px; }
+.form { display: flex; flex-direction: column; gap: 16px; }
+.row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.field { display: flex; flex-direction: column; gap: 5px; }
+.field label { font-size: 0.8rem; font-weight: 600; color: var(--text2); }
+.opt { font-weight: 400; color: var(--text3); }
+.field input, .field select, .field textarea {
+  background: var(--bg3); border: 1.5px solid var(--border); color: var(--text);
+  padding: 10px 12px; border-radius: 8px; font-size: 0.88rem; outline: none;
+  transition: border-color 0.2s; resize: vertical;
+}
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--accent); }
+.err { border-color: var(--red) !important; }
+.error { font-size: 0.73rem; color: var(--red); }
+.formBtns { display: flex; gap: 10px; }
+.btnAdd { background: var(--accent); color: #fff; border: none; padding: 10px 22px; border-radius: 8px; font-weight: 600; font-size: 0.88rem; }
+.btnCancel { background: var(--bg3); color: var(--text2); border: 1px solid var(--border); padding: 10px 22px; border-radius: 8px; font-weight: 500; font-size: 0.88rem; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 16px; }
+.card { background: var(--bg2); border: 1px solid var(--border); border-radius: var(--radius); padding: 20px; display: flex; flex-direction: column; gap: 12px; transition: border-color 0.2s; }
+.card:hover { border-color: var(--accent); }
+.cardTop { display: flex; align-items: center; gap: 12px; }
+.cardIcon { font-size: 1.8rem; }
+.cardInfo { flex: 1; }
+.cardName { font-weight: 600; font-size: 0.95rem; color: var(--text); }
+.cardDate { font-size: 0.75rem; color: var(--text3); margin-top: 2px; }
+.cardStats { display: flex; gap: 16px; flex-wrap: wrap; font-size: 0.82rem; color: var(--text2); }
+.cardActions { display: flex; align-items: center; justify-content: space-between; padding-top: 8px; border-top: 1px solid var(--border); }
+.viewBtn { font-size: 0.82rem; font-weight: 600; color: var(--accent2); }
+.deleteBtn { background: none; border: none; color: var(--text3); font-size: 0.8rem; transition: color 0.2s; }
+.deleteBtn:hover { color: var(--red); }
+@media (max-width: 600px) { .row { grid-template-columns: 1fr; } }

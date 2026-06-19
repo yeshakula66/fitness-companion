@@ -1,0 +1,5 @@
+.page { min-height: calc(100vh - 60px); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; text-align: center; padding: 32px; }
+.icon { font-size: 4rem; }
+.page h1 { font-size: 5rem; font-weight: 800; color: var(--accent); }
+.page p { color: var(--text2); font-size: 1rem; }
+.btn { background: var(--accent); color: #fff; padding: 11px 24px; border-radius: 8px; font-weight: 600; margin-top: 8px; }
